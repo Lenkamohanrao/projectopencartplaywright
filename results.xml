@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="7.433813">
+<testsuite name="AccountRegistration.spec.ts" timestamp="2026-04-23T12:31:29.483Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.989" errors="0">
+<testcase name="user registration test @master @regression @sanity" classname="AccountRegistration.spec.ts" time="5.989">
+</testcase>
+</testsuite>
+</testsuites>
